@@ -1,4 +1,4 @@
-# surveytable (development version)
+# surveytable 0.10.0
 
 * `raw` is now a separate argument to `set_opts()`, supported with `output = "screen"`, `"CSV"`, and `"Excel"`. `output = "raw"` is no longer supported.
 * More `set_opts(output = *)` options: `"Word"`, `"Excel"`, `"Excel_v1"`, `"flextable"`.
