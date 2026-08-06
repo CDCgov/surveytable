@@ -1,12 +1,14 @@
 #### !!! If making changes, update: .astra_producer()
 
-version = packageVersion("surveytable")
+version = meta$Version
 
 citHeader(
   'Please include this or similar in your Methods section: '
   , 'Data analyses were performed using the R package "surveytable" (version '
   , version, ').', sep = ''
 )
+
+## Want to retain DOI.
 
 bibentry(
   bibtype  = "Manual",
