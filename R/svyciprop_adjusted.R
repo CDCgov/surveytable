@@ -105,7 +105,7 @@ svyciprop_adjusted = function(formula
     rat.squ = 0 # limit case: set to zero
   }
 
-  if (rval > 0) {  #Adjusted effective sample size
+  if (rval > 0 && rval < 1) {  #Adjusted effective sample size
     n.eff = min(nrow(design), n.eff*rat.squ)
   } else {
     n.eff = nrow(design) #limit case: set to sample size

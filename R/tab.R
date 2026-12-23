@@ -239,7 +239,7 @@ tab = function(...
 		if (is.na(ci$UL)) ci$UL = 1
 
 		# If SE = 0, n > 0, then LL = UL = 0.5
-		if (ret1$SE == 0) {
+		if (ret1$SE == 0 && !(ci$LL <= ret1$Proportion && ret1$Proportion <= ci$UL)) {
 		  ci$LL = ci$UL = ret1$Proportion
 		}
 		assert_that(ret1$SE >= 0, ci$LL <= ret1$Proportion, ci$UL >= ret1$Proportion)
